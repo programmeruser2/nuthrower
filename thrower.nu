@@ -107,7 +107,7 @@ def test_exploit [service: string, exploit: string] {
 	print "---stderr end---"
 }
 
-def view_logs [target: string] {
+def view_logs [target?: string] {
 	if target == null {
 		less ($dir | path join logs nuthrower.log)
 	} else {
