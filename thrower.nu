@@ -109,9 +109,9 @@ def test_exploit [service: string, exploit: string] {
 
 def view_logs [target?: string] {
 	if ($target | is-empty) {
-		less ($dir | path join logs nuthrower.log)
+		less -f ($dir | path join logs nuthrower.log)
 	} else {
-		less ($dir | path join logs $"($target).log")
+		less -f ($dir | path join logs $"($target).log")
 	}
 }
 
