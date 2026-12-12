@@ -4,7 +4,7 @@ set -e
 NUSHELL_URL="https://github.com/nushell/nushell/releases/download/0.117.0/nu-0.117.0-x86_64-unknown-linux-gnu.tar.gz"
 PREFIX=/root/.nuthrower
 
-mkdir -p $PREFIX
+mkdir -p $PREFIX/bin
 echo "install thrower and service"
 cp thrower.nu $PREFIX/bin/nuthrower
 cp service.sh /etc/init.d/nuthrower
