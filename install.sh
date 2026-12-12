@@ -9,14 +9,14 @@ mkdir -p $PREFIX/bin
 echo "download nushell"
 cd /tmp
 wget $NUSHELL_URL -O nu.tar.gz
-mkdir nu
+mkdir -p nu
 cd nu
 echo "extract"
 tar -xzf ../nu.tar.gz --strip-components=1
 echo "install nushell"
 mv nu* $PREFIX/
 
-mkdir /nu
+mkdir -p /nu
 cd /nu
 git clone $NUTHROWER_URL .
 echo "ok"
