@@ -161,5 +161,9 @@ def "main test" [
 def "main logs" [
 	target?: string # The service you want to view the logs for. Leave blank to view the thrower logs 
 ] {
-	view_logs $target 
+	if $target == null {
+		view_logs 	
+	} else {
+		view_logs $target 
+	}
 }
