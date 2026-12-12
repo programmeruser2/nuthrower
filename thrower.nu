@@ -108,7 +108,7 @@ def test_exploit [service: string, exploit: string] {
 }
 
 def view_logs [target?: string] {
-	if target == null {
+	if ($target | is-empty) {
 		less ($dir | path join logs nuthrower.log)
 	} else {
 		less ($dir | path join logs $"($target).log")
@@ -161,7 +161,7 @@ def "main test" [
 def "main logs" [
 	target?: string # The service you want to view the logs for. Leave blank to view the thrower logs 
 ] {
-	if $target == null {
+	if ($target | is-empty) {
 		view_logs 	
 	} else {
 		view_logs $target 
