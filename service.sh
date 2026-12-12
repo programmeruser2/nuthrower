@@ -8,9 +8,9 @@
 # Short-Description: Nuthrower A&D competition runner
 ### END INIT INFO
 
-PATH=/sbin:/usr/sbin:/bin:/usr/bin:/usr/local/bin
+PATH=/sbin:/usr/sbin:/bin:/usr/bin:/root/.local/bin
 
-DAEMON=/usr/bin/nu
+DAEMON=/root/.local/bin/nu
 APP=/usr/local/bin/nuthrower
 
 PIDFILE=/run/nuthrower.pid
