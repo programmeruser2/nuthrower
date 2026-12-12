@@ -7,7 +7,6 @@ PREFIX=/root/.nuthrower
 mkdir -p $PREFIX/bin
 echo "install thrower and service"
 cp thrower.nu $PREFIX/bin/nuthrower
-cp service.sh /etc/init.d/nuthrower
 echo "download nushell"
 cd /tmp
 wget $NUSHELL_URL -O nu.tar.gz
